@@ -1,0 +1,33 @@
+{
+  "item": {
+    "id": "979899100101",
+    "restype": "watchface",
+    "name": "Bad Apple!!",
+    "description": "## 一款因\"迷因\"诞生的整活表盘\n\n> <span style=\"color: #ff6b6b; font-size: 26px; font-weight: 700\">*****注意！！！此表盘使用了矮人科技，存储占用一安装立即变大变高，请预留约``60MB``的空间*****</span>\n\n![你假装这里有一个黑白画面](https://github.com/mehtmls/save-sever/blob/main/BadApple/BadApple.gif?raw=true)",
+    "preview": [
+      "media/头图 - BadApple.png"
+    ],
+    "icon": "media/图标 - BadApple.png",
+    "cover": "media/头图 - BadApple.png",
+    "author": [
+      {
+        "name": "ttl",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "点 击 查 看 D e m o",
+      "url": "https://www.bilibili.com/video/BV1tEMr6UEPS/",
+      "icon": "test"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "20fps",
+      "file_name": "downloads/BadApple.face"
+    }
+  },
+  "ext": {}
+}
